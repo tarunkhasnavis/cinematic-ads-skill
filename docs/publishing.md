@@ -1,33 +1,25 @@
-# Publishing this package
+# Share the skill and article
 
-The prepared package is local. A GitHub repository has not been created or pushed, and the article has not been posted to X.
+Repository: [tarunkhasnavis/cinematic-ads-skill](https://github.com/tarunkhasnavis/cinematic-ads-skill).
 
-## GitHub
-
-1. Choose the GitHub owner and visibility. The suggested repository name is `cinematic-ads-skill`. Review the included MIT license before making the repository public.
-2. Create an empty repository and push the committed source. Do not add `node_modules`, browser profiles, `.env` files, frame caches or private product assets. The included example exports are intentional demo artifacts.
-3. Set the pushed release branch as the repository's default, or rename it to `main` as part of publication. The local preparation uses a `codex/` branch.
-4. Check the README, article, relative links, videos and skill folder in GitHub. To make videos visible inline in GitHub prose, upload the supplied example MP4 through GitHub's editor and use the resulting attachment URL; ordinary MP4 links remain usable as downloads.
-5. Replace the local installation source in shared copy with the actual repository, for example `npx skills add OWNER/cinematic-ads-skill --skill cinematic-html-decks`. `OWNER` is a placeholder, not an existing repository claim.
-
-If using the GitHub CLI, this command **creates and pushes a public repository** and should only be run when you intend to publish:
+Install command:
 
 ```bash
-gh repo create cinematic-ads-skill --public --source=. --remote=origin --push
+npx skills add tarunkhasnavis/cinematic-ads-skill --skill cinematic-html-decks
 ```
 
-For a downloaded ZIP without `.git`, initialize a repository and make a commit first. The ZIP contains source and demos, not local Git history. See [GitHub CLI documentation](https://cli.github.com/manual/gh_repo_create).
+Article: [turn your product repo into motion ads](https://github.com/tarunkhasnavis/cinematic-ads-skill/blob/main/article/from-product-to-motion-ads.md).
 
-## Article
+## Post the article
 
-The complete draft is `article/from-product-to-motion-ads.md`. Its format follows the supplied reference: a personal introduction, a visual example, numbered practical steps, and a reusable brief. Its wording and examples are original.
+The Markdown article is ready to copy into an X Article or blog. The short announcement is in `article/launch-post.md`. An X post has not been published as part of this GitHub release.
 
-For an X Article or blog:
+Attach the included Stillroom video where the article introduces the runnable example. To show the original Cashew work as well, attach your approved Ad 1 clip near the opening; Cashew brand media is not included in this public package. Keep the install command, GitHub link and reference attribution.
 
-1. Paste the article body, preserving headings, code and the preset table. The short launch post is in `article/launch-post.md`.
-2. Attach `exports/stillroom-x-square.mp4` after the Stillroom introduction. Optionally attach your approved Cashew Ad 1 clip near the introduction and a fixed-copy Cashew clip near step 3. Cashew media is not bundled in the public package.
-3. Replace repository-relative links with the actual published GitHub URLs. Keep the links to the reference article, Brace and official platform guidance.
-4. Upload the portrait examples beside step 6 if the publishing surface supports multiple videos. Use the included posters as cover images where useful.
-5. Review the final mobile layout and all code blocks. Publishing the article and publishing ad campaigns are separate actions.
+For an inline GitHub video player, upload the example MP4 through GitHub's editor and use the resulting attachment URL. The existing poster and MP4 links work as previews and downloads without that additional upload.
 
-There are no speed, conversion or revenue claims in this draft. The documented results concern creative iteration and local file export. Update the platform guide when specifications change.
+## Update the repository
+
+Make changes on a branch, run the relevant checks, and submit a pull request. Keep private product assets and local build dependencies out of the repository. The install command follows the default branch, so verify the complete skill folder before merging an update.
+
+The export and platform details live in [platform-export.md](platform-export.md); the article stays focused on the workflow. Publishing ad campaigns is separate from sharing this repository.

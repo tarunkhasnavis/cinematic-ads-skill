@@ -1,5 +1,7 @@
-I used Cashew’s existing product assets to make motion ads, then packaged the design lessons into a reusable AI skill.
+I made motion ads for Cashew with a coding agent: HTML → MP4.
 
-Here’s what worked, what looked awful, and how to repeat the workflow for your own product.
+The useful change: keep one claim on screen while the product shows what it means.
 
-Full guide + skill below.
+I packaged it into a reusable skill, with an example and X/Meta exports.
+
+https://github.com/tarunkhasnavis/cinematic-ads-skill

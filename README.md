@@ -6,6 +6,30 @@ Read the walkthrough: **[turn your product repo into motion ads](article/from-pr
 
 The skill helps an agent choose a product story, write concrete copy, preserve a brand, and coordinate the animation. It is not an automatic repo-to-ad service. You supply the product facts and assets, review the creative, and choose the placements.
 
+## Install the skill
+
+Install from [tarunkhasnavis/cinematic-ads-skill](https://github.com/tarunkhasnavis/cinematic-ads-skill) with the [Skills CLI](https://www.skills.sh/docs/cli):
+
+```bash
+npx skills add tarunkhasnavis/cinematic-ads-skill --skill cinematic-html-decks
+```
+
+Choose the agent and installation scope in the CLI. You can also copy the **entire** `skills/cinematic-html-decks` directory into your agent's supported skills location; for Codex, a repository-scoped location is `.agents/skills/cinematic-html-decks`.
+
+The complete skill includes its references, original artwork, deck runtime, story progress helpers, and `assets/ad-kit`. An installed skill can copy that kit into a new project and run its own `npm ci`; it does not need this repository to stay at its original path.
+
+Example request:
+
+```text
+Use cinematic-html-decks to make a 12-second ad for this product.
+Use the repo's actual branding, product UI and supported claims.
+Keep the headline and benefit visible while the product action plays
+beside or below them. Compose X square and Meta vertical versions.
+Deliver editable HTML, verified MP4s, posters and separate post copy.
+```
+
+Read the short [walkthrough](article/from-product-to-motion-ads.md) for the Cashew example and a starter prompt.
+
 ## Try the example
 
 **Stillroom** is a fictional photo-editing product. Its 12-second demo keeps the headline visible while the product compares two edits and keeps a selection. It uses original SVG artwork and system fonts; no Cashew assets are required.
@@ -20,9 +44,11 @@ The skill helps an agent choose a product story, write concrete copy, preserve a
 - `ffmpeg` and `ffprobe` on your PATH, with the `libx264` and AAC encoders available. For example, `brew install ffmpeg` on macOS or `sudo apt-get install ffmpeg` on Debian/Ubuntu. See [FFmpeg downloads](https://ffmpeg.org/download.html) for other systems.
 - Playwright Chromium, installed below. Linux may need browser system dependencies via `npx playwright install --with-deps chromium`.
 
-From this repository:
+Clone the repository to run the example:
 
 ```bash
+git clone https://github.com/tarunkhasnavis/cinematic-ads-skill.git
+cd cinematic-ads-skill
 npm ci
 npx playwright install chromium
 npm test
@@ -53,30 +79,6 @@ npm run preview
 ```
 
 Open the printed URL and add `&t=4.5` to inspect a held frame. Change `preset=x-square` to `preset=meta-feed` or `preset=meta-vertical` to inspect the other compositions. The exporter selects dimensions independently of your browser window.
-
-## Install the skill
-
-From a local checkout, the [Skills CLI](https://www.skills.sh/docs/cli) can discover the skill folder:
-
-```bash
-npx skills add . --skill cinematic-html-decks
-```
-
-After you publish this repository, replace the local `.` with your real `owner/repository`. Choose the agent and installation scope in the CLI. You can also copy the **entire** `skills/cinematic-html-decks` directory into your agent's supported skills location; for Codex, a repository-scoped location is `.agents/skills/cinematic-html-decks`.
-
-The complete skill includes its references, original artwork, deck runtime, story progress helpers, and `assets/ad-kit`. An installed skill can copy that kit into a new project and run its own `npm ci`; it does not need this repository to stay at its original path.
-
-Example request:
-
-```text
-Use cinematic-html-decks to make a 12-second ad for this product.
-Use the repo's actual branding, product UI and supported claims.
-Keep the headline and benefit visible while the product action plays
-beside or below them. Compose X square and Meta vertical versions.
-Deliver editable HTML, verified MP4s, posters and separate post copy.
-```
-
-There is a more detailed brief at the end of the [article](article/from-product-to-motion-ads.md).
 
 ## Use your own HTML
 
