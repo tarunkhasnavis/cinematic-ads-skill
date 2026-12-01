@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Aperture — Photo selection demo</title>
+  <meta name="description" content="A fictional photo-review workflow demonstrating a coordinated cinematic HTML presentation.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="deck.css"><script src="world.js" defer></script><script src="deck.js" defer></script>
+</head>
+<body>
+  <canvas id="world" aria-hidden="true"></canvas>
+  <main id="stage" aria-label="Aperture fictional product demonstration">
+    <!-- Scene metadata configures field, transition and common logical anchors.
+         Cues use seconds. Matching data-carry keys maintain photo continuity. -->
+    <section class="slide introduction" id="slide-1" aria-label="1. Choose a set to share" data-title="Choose a set to share" data-theme="paper" data-scene="rings" data-focus="1110 410" data-transition="iris" data-anchor="1110 410">
+      <header class="slide-header"><span class="wordmark">aperture<span>○</span></span><span class="demo-label">FICTIONAL DEMO</span></header>
+      <div class="copy intro-copy"><h1 class="cue" data-cinematic="headline" data-at=".2">Choose a set<br>to <em>share.</em></h1><p class="lede cue" data-at=".65">Add photos, compare candidates,<br>then prepare a selection.</p></div>
+      <figure class="photo opening-secondary cue" data-cinematic="photo" data-at=".35" data-duration="1.3" data-move="fan-left"><img src="artwork/ridge.svg" alt="Illustrated ridge landscape"><figcaption>Ridge study</figcaption></figure>
+      <figure class="photo opening-primary cue" data-cinematic="photo" data-at=".5" data-duration="1.4" data-move="fan-right" data-carry="coast"><img src="artwork/coast-wide.svg" alt="Illustrated wide coastal view"><figcaption>Coast walk / Wide view</figcaption></figure>
+      <footer class="slide-footer"><span>Illustrated sample images</span><span>01 / 05</span></footer>
+      <aside class="speaker-notes">Aperture is fictional. This presentation illustrates a photo selection workflow, not a live product or validated performance claim.</aside>
+    </section>
+    <section class="slide import" id="slide-2" aria-label="2. Add the photos" data-title="Add the photos" data-theme="night" data-scene="flow" data-focus="1060 410" data-profile="85 .85 60 1" data-transition="shutter" data-anchor="980 405" hidden inert aria-hidden="true">
+      <header class="slide-header"><span class="wordmark">aperture<span>○</span></span><span class="demo-label">FICTIONAL DEMO</span></header>
+      <div class="copy"><h1 class="cue" data-cinematic="headline" data-at=".18">Add the<br><em>photos.</em></h1><p class="lede cue" data-at=".55">Bring the candidates into<br>one contact sheet.</p></div>
+      <div class="contact-sheet cue" data-at=".28" data-duration="1.2" data-move="scale"><div class="ui-top"><span>Coast walk</span><span class="ui-label">CONTACT SHEET</span></div><div class="import-slot"><span aria-hidden="true">＋</span> Add photos</div><p class="ui-note">Sample collection</p></div>
+      <figure class="photo contact-photo contact-wide cue" data-cinematic="photo" data-at=".48" data-duration="1.3" data-carry="coast"><img src="artwork/coast-wide.svg" alt="Illustrated wide coastal view"><figcaption>Wide view</figcaption></figure>
+      <figure class="photo contact-photo contact-close cue" data-cinematic="photo" data-at=".67" data-duration="1.25"><img src="artwork/coast-close.svg" alt="Illustrated closer crop of the coast"><figcaption>Closer crop</figcaption></figure>
+      <figure class="photo contact-photo contact-ridge cue" data-cinematic="photo" data-at=".86" data-duration="1.2"><img src="artwork/ridge.svg" alt="Illustrated ridge landscape"><figcaption>Ridge study</figcaption></figure>
+      <svg class="connector" viewBox="0 0 1440 810" aria-hidden="true"><path class="connection-track" d="M507 563C590 563 576 653 672 653H1112"/><path class="connection-reveal" pathLength="1" data-draw-at="1.1" d="M507 563C590 563 576 653 672 653H1112"/></svg>
+      <footer class="slide-footer"><span>02 / 05</span></footer>
+      <aside class="speaker-notes">The contact sheet contains local sample illustrations. The Add photos surface is a noninteractive product mockup.</aside>
+    </section>
+    <section class="slide compare" id="slide-3" aria-label="3. Compare two candidates" data-title="Compare two candidates" data-theme="mist" data-scene="lobes" data-focus="1000 450" data-transition="diagonal" data-anchor="970 450" hidden inert aria-hidden="true">
+      <header class="slide-header"><span class="wordmark">aperture<span>○</span></span><span class="demo-label">FICTIONAL DEMO</span></header>
+      <div class="compare-copy"><h1 class="cue" data-cinematic="headline" data-at=".18">Compare two <em>candidates.</em></h1><p class="lede cue" data-at=".55">Look at the crop and framing before choosing one.</p></div>
+      <figure class="photo comparison-photo comparison-wide cue" data-cinematic="photo" data-at=".3" data-duration="1.2" data-carry="coast"><img src="artwork/coast-wide.svg" alt="Illustrated wide coastal view"><figcaption><span>Wide view</span><span>Candidate A</span></figcaption></figure>
+      <figure class="photo comparison-photo comparison-close cue" data-cinematic="photo" data-at=".55" data-duration="1.3"><img src="artwork/coast-close.svg" alt="Illustrated closer coastal crop"><figcaption><span>Closer crop</span><span>Candidate B</span></figcaption></figure>
+      <footer class="slide-footer"><span>03 / 05</span></footer>
+      <aside class="speaker-notes">Both candidates are illustrations of the same coast. The example asks the reviewer to choose a composition rather than promising automatic ranking.</aside>
+    </section>
+    <section class="slide select" id="slide-4" aria-label="4. Keep the ones you choose" data-title="Keep the ones you choose" data-theme="paper" data-scene="rings" data-focus="1055 407" data-transition="ribbon" data-anchor="720 440" hidden inert aria-hidden="true">
+      <header class="slide-header"><span class="wordmark">aperture<span>○</span></span><span class="demo-label">FICTIONAL DEMO</span></header>
+      <div class="copy select-copy"><h1 class="cue" data-cinematic="headline" data-at=".18">Keep the ones<br>you <em>choose.</em></h1><p class="lede cue" data-at=".55">Mark a photo to include it<br>in the selection.</p><div class="selection-note cue" data-cinematic="line" data-at="1.1"><span aria-hidden="true">✓</span><p>Wide view<br><small>Included in the sample selection</small></p></div></div>
+      <figure class="photo selected-photo cue" data-cinematic="photo" data-at=".35" data-duration="1.3" data-carry="coast"><img src="artwork/coast-wide.svg" alt="Illustrated coastal view selected for the sample set"><figcaption><span>Coast walk</span><span>Selected ✓</span></figcaption></figure>
+      <footer class="slide-footer"><span>04 / 05</span></footer>
+      <aside class="speaker-notes">The selected photo is carried from the comparison. Its rotated presentation settles into the same pose as the final DOM element.</aside>
+    </section>
+    <section class="slide share" id="slide-5" aria-label="5. Share the selection" data-title="Share the selection" data-theme="night" data-scene="lobes" data-focus="1090 430" data-transition="iris" data-anchor="1070 380" hidden inert aria-hidden="true">
+      <header class="slide-header"><span class="wordmark">aperture<span>○</span></span><span class="demo-label">FICTIONAL DEMO</span></header>
+      <div class="copy share-copy"><h1 class="cue" data-cinematic="headline" data-at=".18">Share the<br><em>selection.</em></h1><p class="lede cue" data-at=".55">Preview the chosen photos and the note<br>that will accompany them.</p><a class="restart cue" data-at="1.2" href="#1">Review the demo</a></div>
+      <div class="share-panel cue" data-at=".28" data-duration="1.2" data-move="scale"><div class="ui-top"><span>Coast walk</span><span class="ui-label">SHARE PREVIEW</span></div><div class="share-note"><span class="ui-label">NOTE</span><p>Here are the photos I selected<br>from the coast walk.</p></div><div class="preview-control">Preview share</div></div>
+      <figure class="photo shared-photo cue" data-cinematic="photo" data-at=".4" data-duration="1.3" data-carry="coast"><img src="artwork/coast-wide.svg" alt="Illustrated coastal view in the sample share preview"></figure>
+      <footer class="slide-footer"><span>05 / 05</span></footer>
+      <aside class="speaker-notes">The share preview is illustrative. There is no upload, external destination or message-sending behavior.</aside>
+    </section>
+  </main>
+  <nav id="controls" aria-label="Slide navigation"><button type="button" id="previous" aria-label="Previous slide">←</button><span id="slide-count" aria-live="polite" aria-atomic="true">1 / 5</span><button type="button" id="next" aria-label="Next slide">→</button><span class="control-divider" aria-hidden="true"></span><button type="button" id="replay" aria-label="Replay this slide" title="Replay this slide (R)">↻</button><button type="button" id="autoplay" aria-pressed="false">Play deck</button></nav>
+  <p id="keyboard-hint">← → / SPACE <span>navigate</span> &nbsp; R <span>replay</span></p>
+  <noscript><p class="no-script">Enable JavaScript to navigate, or print to read every scene.</p></noscript>
+</body>
+</html>

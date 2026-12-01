@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "preset": "meta-feed",
+  "width": 1080,
+  "height": 1350,
+  "fps": 30,
+  "bitrate": "6M",
+  "duration": 12,
+  "audio": "none",
+  "video": "stillroom-meta-feed.mp4",
+  "poster": "stillroom-meta-feed-poster.png",
+  "samples": [
+    {
+      "time": 0,
+      "file": "stillroom-meta-feed-00000ms.png",
+      "sha256": "0fef7a438ff5baa98febe4901bc113a56f1a60ab5c28b63a338ab28bd0199679"
+    },
+    {
+      "time": 2,
+      "file": "stillroom-meta-feed-02000ms.png",
+      "sha256": "cffde5807977247ac516a7c2eb4f5b1020bd7f6b6b5a9782b1334e8dcd5034e0"
+    },
+    {
+      "time": 6,
+      "file": "stillroom-meta-feed-06000ms.png",
+      "sha256": "80829ab9547cfff79ae12f62f66542ed486235cd8fe82346161a27627dff23af"
+    },
+    {
+      "time": 11,
+      "file": "stillroom-meta-feed-11000ms.png",
+      "sha256": "e8d8e96e832c68780b9bb5c188fbc8db7378efb4fab14a92207457c80075704e"
+    }
+  ],
+  "source": "index.html",
+  "network": "local assets only",
+  "deterministicSeek": true,
+  "seekTolerance": {
+    "maxChannelDelta": 2,
+    "maxChangedChannelFraction": 0.001
+  },
+  "seekPixelDifference": {
+    "mean": 1.7146776406035666e-7,
+    "max": 1,
+    "changed": 1,
+    "changedFraction": 1.7146776406035666e-7,
+    "width": 1080,
+    "height": 1350
+  },
+  "frames": 360,
+  "bytes": 6703230
+}

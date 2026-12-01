@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Stillroom — original motion-ad example</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="viewport"><main id="stage" data-preset="x-square" aria-label="Stillroom fictional photo comparison ad">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <header class="brand" data-key="brand"><span class="brand-mark" aria-hidden="true"></span> stillroom<span class="example-label">FICTIONAL PRODUCT</span></header>
+  <section class="copy" data-key="copy"><h1>Compare <span>two edits.</span></h1><p>Keep the one you like.</p></section>
+  <section class="workspace" aria-label="Illustrative photo comparison">
+    <div class="comparison" data-motion="comparison">
+      <img src="artwork/cool.svg" alt="Original geometric still life in a cool color treatment">
+      <div class="warm-layer"><img src="artwork/warm.svg" alt="The same original still life in a warm color treatment"></div>
+      <div class="divider" aria-hidden="true"><i></i></div>
+      <span class="image-caption">SAME PHOTO · TWO EDITS</span>
+    </div>
+    <figure class="edit edit-a" data-motion="cool"><img src="artwork/cool.svg" alt="Cool edit"><figcaption><span>Cool</span><span class="selection-dot" aria-hidden="true"></span></figcaption></figure>
+    <figure class="edit edit-b" data-motion="warm"><img src="artwork/warm.svg" alt="Warm edit"><figcaption><span>Warm</span><span class="selection-dot" aria-hidden="true"></span></figcaption></figure>
+    <span class="selection-note" aria-live="off">Warm edit selected</span>
+  </section>
+  <footer class="closing" data-key="closing"><span class="cta">Try the comparison</span></footer>
+</main></div>
+<button id="playback" type="button" aria-label="Pause preview">Pause</button>
+<script type="module" src="ad.js"></script>
+</body>
+</html>

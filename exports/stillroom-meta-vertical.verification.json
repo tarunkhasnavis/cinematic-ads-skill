@@ -1,0 +1,26 @@
+{
+  "file": "stillroom-meta-vertical.mp4",
+  "passed": true,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 360,
+  "duration": 12,
+  "codec": "h264",
+  "pixelFormat": "yuv420p",
+  "audio": "none",
+  "bytes": 9372787,
+  "faststart": true,
+  "decodedFrames": [
+    {
+      "time": 2,
+      "file": "stillroom-meta-vertical-decoded-2s.png",
+      "meanChannelError": 2.055
+    },
+    {
+      "time": 11,
+      "file": "stillroom-meta-vertical-decoded-11s.png",
+      "meanChannelError": 2.039
+    }
+  ]
+}

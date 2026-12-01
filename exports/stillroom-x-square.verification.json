@@ -1,0 +1,26 @@
+{
+  "file": "stillroom-x-square.mp4",
+  "passed": true,
+  "width": 1080,
+  "height": 1080,
+  "fps": 30,
+  "frames": 360,
+  "duration": 12,
+  "codec": "h264",
+  "pixelFormat": "yuv420p",
+  "audio": "none",
+  "bytes": 7602933,
+  "faststart": true,
+  "decodedFrames": [
+    {
+      "time": 2,
+      "file": "stillroom-x-square-decoded-2s.png",
+      "meanChannelError": 1.909
+    },
+    {
+      "time": 11,
+      "file": "stillroom-x-square-decoded-11s.png",
+      "meanChannelError": 1.883
+    }
+  ]
+}

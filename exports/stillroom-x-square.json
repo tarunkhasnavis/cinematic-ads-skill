@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "preset": "x-square",
+  "width": 1080,
+  "height": 1080,
+  "fps": 30,
+  "bitrate": "6M",
+  "duration": 12,
+  "audio": "none",
+  "video": "stillroom-x-square.mp4",
+  "poster": "stillroom-x-square-poster.png",
+  "samples": [
+    {
+      "time": 0,
+      "file": "stillroom-x-square-00000ms.png",
+      "sha256": "115f7285ce43091d85fce3a37663738856157bcccbad257eb371c0478107c4bb"
+    },
+    {
+      "time": 2,
+      "file": "stillroom-x-square-02000ms.png",
+      "sha256": "a4fa4fb74759f26490deb33c30cb07577c194243af52776f0836153fd25d4b8a"
+    },
+    {
+      "time": 6,
+      "file": "stillroom-x-square-06000ms.png",
+      "sha256": "5eb774bcb96ce14cf1217d4b6962071459c27ce6d5df28f13192a9e8c3770287"
+    },
+    {
+      "time": 11,
+      "file": "stillroom-x-square-11000ms.png",
+      "sha256": "eedfc872f77944adbe09e3b4c4522f86d8e730cce160afc2d43d5d0c92ef8e66"
+    }
+  ],
+  "source": "index.html",
+  "network": "local assets only",
+  "deterministicSeek": true,
+  "seekTolerance": {
+    "maxChannelDelta": 2,
+    "maxChangedChannelFraction": 0.001
+  },
+  "seekPixelDifference": {
+    "mean": 0,
+    "max": 0,
+    "changed": 0,
+    "changedFraction": 0,
+    "width": 1080,
+    "height": 1080
+  },
+  "frames": 360,
+  "bytes": 7602933
+}

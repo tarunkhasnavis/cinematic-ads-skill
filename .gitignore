@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+.cache/
+.frames/
+playwright-report/
+test-results/
+*.log
+*.partial.mp4

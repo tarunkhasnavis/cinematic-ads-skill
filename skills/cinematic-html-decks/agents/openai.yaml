@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinematic Decks & Motion Ads"
+  short_description: "Build branded decks and editable product motion ads"
+  default_prompt: "Use $cinematic-html-decks to turn my product's real capabilities and brand into a concrete visual story in the requested presentation or motion-ad format."
