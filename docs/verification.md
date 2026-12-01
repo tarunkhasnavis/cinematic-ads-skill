@@ -1,6 +1,6 @@
 # Verification record
 
-Checked December 1, 2026 on macOS with Node 25.8.1, Playwright 1.65.1 Chromium, pngjs 7.0.0 and FFmpeg/ffprobe 8.1.2. Package dependencies are pinned in the lockfile. Node 22 is the declared minimum and the supplied CI target; that separate Linux/Node 22 CI run has not yet occurred.
+Checked December 1, 2026 on macOS with Node 25.8.1, Playwright 1.65.1 Chromium, pngjs 7.0.0 and FFmpeg/ffprobe 8.1.2. Package dependencies are pinned in the lockfile. Node 22 is the declared minimum. The [public release verification run](https://github.com/tarunkhasnavis/cinematic-ads-skill/actions/runs/46587635510) also passed on Ubuntu with Node 22: all eight tests and verification of all three shipped MP4s.
 
 ## Export kit
 
@@ -39,9 +39,21 @@ Visual review covered the authored comparison and selected-result states in all 
 - An independent reader applied the public skill to a different fictional product brief and produced an appropriate storyboard/export plan without the original chat. This was a planning exercise, not a second completed campaign.
 - Public text was scanned for personal filesystem paths, chat/ticket identifiers, credentials and private project context. Downloaded reference-site bundles and private brand assets are excluded.
 
+## Public installation
+
+The repository is public at [tarunkhasnavis/cinematic-ads-skill](https://github.com/tarunkhasnavis/cinematic-ads-skill), with `main` as the default branch. Anonymous requests successfully retrieved the repository metadata, README, article and skill entrypoint.
+
+The public install command was run through Skills CLI 1.9.1 in a fresh project:
+
+```bash
+npx skills add tarunkhasnavis/cinematic-ads-skill --skill cinematic-html-decks
+```
+
+The test selected Codex, copied the files rather than linking them, and disabled telemetry. All 44 installed files matched the released skill's bytes. No global installation was replaced.
+
 ## Limits
 
-The package was not uploaded to X or Meta, reviewed by either platform, or run as a campaign. Windows/Linux rendering, every browser/GPU, and every account/placement configuration were not tested. The included GitHub Actions workflow is prepared for a future repository push, not reported as a completed run.
+The package was not uploaded to X or Meta, reviewed by either platform, or run as a campaign. Windows, every browser/GPU, and account-specific placement configurations were not tested. Linux CI exercised all three layouts and a short AAC encoding fixture; the full 12-second sample videos were exported on macOS and also decoded and checked in Linux CI.
 
 The original neutral artwork and system-font example are suitable for a reproducible local exercise. For a real product, supply authorized fonts/assets and verify their rendering in the export environment. The agent still needs accurate product facts and creative review. The kit does not automatically ingest arbitrary websites or convert any existing deck directly into an ad.
 
